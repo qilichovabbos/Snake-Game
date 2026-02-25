@@ -3,7 +3,7 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # Telegram tokenni environment variable orqali olish
-TOKEN = os.getenv("8412801749:AAHRToJvbohX6sfR5cjit47nfq_sZEIgIBE")  # TOKEN → Railway da beriladigan variable name
+TOKEN = os.getenv("BOT_TOKEN")  # TOKEN → Railway da beriladigan variable name
 bot = telebot.TeleBot(TOKEN)
 
 @bot.message_handler(commands=['start'])
@@ -20,4 +20,5 @@ def start(message):
     )
 
 print("Bot ishga tushdi ✅")
+
 bot.polling()
